@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+ROADMAP.md
 
 # IDE / OS
 .idea/
@@ -12,3 +13,6 @@ out/
 
 # Logs
 *.log
+
+# App data (images, thumbnails, cache)
+data/

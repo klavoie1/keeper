@@ -10,3 +10,21 @@ services:
 
 volumes:
   pgdata:
+
+# When the backend runs in Docker later, add a service like this.
+# The app data folder is one volume; user libraries are separate read-only mounts.
+#
+#  backend:
+#    build: .
+#    env_file: ../.env
+#    environment:
+#      MEDIA_STORAGE_PATH: /data
+#      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB}
+#    volumes:
+#      - ${MEDIA_STORAGE_PATH}:/data
+#      - /path/to/your/books:/libraries/books:ro
+#      - /path/to/your/manga:/libraries/manga:ro
+#    ports:
+#      - "8080:8080"
+#    depends_on:
+#      - db
